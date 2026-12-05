@@ -5,3 +5,7 @@
 
 # Claude Code local settings (may hold Langfuse keys)
 .claude/settings.local.json
+
+# Local state / scratch
+.claude/
+_to_delete/
